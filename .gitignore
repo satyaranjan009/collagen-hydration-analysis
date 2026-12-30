@@ -1,0 +1,12 @@
+# VMD / GROMACS run output
+*.out
+*.dat
+*.log
+*.xtc
+*.trr
+*.edr
+*.gro
+*.dx
+#*#
+.DS_Store
+Thumbs.db
